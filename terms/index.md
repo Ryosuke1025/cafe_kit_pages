@@ -49,6 +49,8 @@ title: 利用規約
 
 - スマレジとの連携には、利用者と株式会社スマレジとの契約が必要です。
 - 外部サービスの停止や仕様の変更により、連携する機能を利用できなくなることがあります。
+- 本アプリは、Google マップの機能とコンテンツを含みます。
+- Google マップの機能とコンテンツの利用には、その時点で最新の [Google マップ / Google Earth 追加利用規約](https://maps.google.com/help/terms_maps/) と [Google プライバシー ポリシー](https://policies.google.com/privacy) が適用されます。
 
 ## 9. 禁止事項
 
@@ -97,3 +99,5 @@ title: 利用規約
 - メールアドレス: info@cafekit.app
 
 制定日: 2026年11月17日
+
+改定日: 2026年12月14日
