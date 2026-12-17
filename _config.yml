@@ -10,3 +10,12 @@ defaults:
       path: ""
     values:
       layout: page
+  - scope:
+      path: skills
+    values:
+      noindex: true
+  - scope:
+      path: skills/tax-filing/SKILL.md
+    values:
+      title: 確定申告の手順
+      permalink: /skills/tax-filing/

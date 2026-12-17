@@ -10,6 +10,9 @@
   {%- endif %}
   <title>{{ doc_title }}</title>
   <meta name="description" content="{{ site.description }}">
+  {%- if page.noindex %}
+  <meta name="robots" content="noindex">
+  {%- endif %}
   <meta name="theme-color" content="#FBF8F3" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#14191D" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
